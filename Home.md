@@ -2,7 +2,7 @@
 ## Welcome to the Fresh Wiki!
 
 ### What is Fresh?
-Fresh, formerly known as "FreshROMs", is a custom firmware made for Samsung devices that primarily brings an "enhanced" stock One UI experience by optimizing the system and porting features not commonly found on "stock ROMs" of supported devices. It ports over features such as:
+Fresh, or FreshROMs, is a custom firmware made for Samsung devices that primarily brings an "enhanced" stock One UI experience by optimizing the system and porting features not commonly found on "stock ROMs" of supported devices. It ports over features such as:
 * Edge Screen and Edge Lighting
 * Video editing capabilities
 * Single Take; and
